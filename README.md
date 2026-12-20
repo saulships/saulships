@@ -12,6 +12,10 @@ directing AI agents and shipping whatever survives review.
   a second-brain Space template for Muse: send the repo to your Muse, it
   builds the Space and seeds it from your memory. Evidence cards, symptom
   search, wikilinks, spaced review, cited answers.
+- **[muse-ai-ui](https://github.com/saulships/muse-ai-ui)** —
+  a Muse (muse.ai) UI spec kit: design tokens, components, mobile
+  routes and Windows shell, with a checker and tests. Unofficial community
+  project.
 - **[Lanterns of the Ninth Tide](https://github.com/saulships/lanterns-of-the-ninth-tide)** —
   an offline card battler in a single HTML file: two tide-keepers duel on a
   moonlit sea, with a moon-phase cost mechanic. No build step, no network.
