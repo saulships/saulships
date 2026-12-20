@@ -16,6 +16,9 @@ directing AI agents and shipping whatever survives review.
   a Muse (muse.ai) UI spec kit: design tokens, components, mobile
   routes and Windows shell, with a checker and tests. Unofficial community
   project.
+- **[muse-github-ship](https://github.com/saulships/muse-github-ship)** —
+  an Agent Skill for shipping Muse projects to GitHub and proving they
+  actually shipped: CI, Pages, Release and pinned-CDN verification.
 - **[Lanterns of the Ninth Tide](https://github.com/saulships/lanterns-of-the-ninth-tide)** —
   an offline card battler in a single HTML file: two tide-keepers duel on a
   moonlit sea, with a moon-phase cost mechanic. No build step, no network.
