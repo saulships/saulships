@@ -8,6 +8,10 @@ directing AI agents and shipping whatever survives review.
 
 ## Projects
 
+- **[muse-ai-second-brain](https://github.com/saul-aigc/muse-ai-second-brain)** —
+  a second-brain Space template for Muse: send the repo to your Muse, it
+  builds the Space and seeds it from your memory. Evidence cards, symptom
+  search, wikilinks, spaced review, cited answers.
 - **[Lanterns of the Ninth Tide](https://github.com/saul-aigc/lanterns-of-the-ninth-tide)** —
   an offline card battler in a single HTML file: two tide-keepers duel on a
   moonlit sea, with a moon-phase cost mechanic. No build step, no network.
