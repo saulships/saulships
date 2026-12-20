@@ -1,6 +1,6 @@
-# Saul AIGC
+# saulships
 
-Second-year blockchain engineering student, currently learning Go.
+Saul AIGC — second-year blockchain engineering student, currently learning Go.
 I run AIGC video experiments and build small AI-tool workflows — mostly by
 directing AI agents and shipping whatever survives review.
 
@@ -23,7 +23,7 @@ directing AI agents and shipping whatever survives review.
   an offline card battler in a single HTML file: two tide-keepers duel on a
   moonlit sea, with a moon-phase cost mechanic. No build step, no network.
 - **Pocket Weather** — a 30-second AI-generated spec ad for a fictional
-  umbrella brand. Submitted to the OMNI AI Film Festival Tokyo (Commercial).
+  umbrella brand.
 
 ## Elsewhere
 
